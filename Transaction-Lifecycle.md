@@ -1,15 +1,15 @@
-## Initial sign-up
-Recurring Contribution is created with status: "Pending"
-Contribution is created with status: Completed TODO Check
+## Initial sign-up (online or offline)
+* Recurring Contribution is created with status: _Pending_
+* Contribution is created with status: _Pending_
 
 ## Reconciliation
-Recurring Contribution is created with status: Pending
-Contribution is updated if found to match recurring contribution (status is not changed).
+* Recurring Contribution is created with status: _Pending_
+* Contribution is updated if found to match recurring contribution (status is not changed).
 
 ## Sync
 If a successful collection report is found:
-* Recurring contribution status is updated to "In Progress".
-* Contribution is updated: TODO check this
+* Recurring contribution status is updated to _In Progress_.
+* Contribution is updated to _Completed_
 
 If a failed collection report is found:
 * Recurring contribution status is not changed.
