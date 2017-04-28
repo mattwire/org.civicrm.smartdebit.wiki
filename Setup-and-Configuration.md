@@ -26,6 +26,7 @@ This allows you to manually sync collection reports, AUDDIS and ARUDD records fr
 
 ## Run Sync Task
 This does exactly the same as the Scheduled Sync Job, but shows the results via the UI.  You will still need to look at the CiviCRM log file to see if anything went wrong!
+![sync task complete](https://github.com/mattwire/uk.co.vedaconsulting.smartdebit/blob/master/wiki/smartdebit_sync_complete.png)
 
 ## Reconcile Transactions
 This is quite a powerful tool which allows you to reconcile and correct differences between Smart Debit and CiviCRM.  Very useful if your organisation have been using Smart Debit directly for a while and are now integrating into CiviCRM, or if you are migrating from an older version of the extension.
