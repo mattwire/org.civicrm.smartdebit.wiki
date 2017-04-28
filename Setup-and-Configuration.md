@@ -24,6 +24,10 @@ Each setting has a help icon associated with it - click it for more information.
 ## Manual Sync
 This allows you to manually sync collection reports, AUDDIS and ARUDD records from Smart Debit.  Useful if you need to sync for a different period (the default is the last 3 months).
 
+## Payment Processor
+You need to configure a Smart Debit payment processor:
+![civicrm payment processor setup](https://github.com/mattwire/uk.co.vedaconsulting.smartdebit/blob/master/wiki/smartdebit_paymentprocessor.png)
+
 ## Run Sync Task
 This does exactly the same as the Scheduled Sync Job, but shows the results via the UI.  You will still need to look at the CiviCRM log file to see if anything went wrong!
 ![sync task complete](https://github.com/mattwire/uk.co.vedaconsulting.smartdebit/blob/master/wiki/smartdebit_sync_complete.png)
