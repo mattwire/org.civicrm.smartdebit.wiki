@@ -30,6 +30,8 @@ You need to configure a Smart Debit payment processor:
 
 ## Run Sync Task
 This does exactly the same as the Scheduled Sync Job, but shows the results via the UI.  You will still need to look at the CiviCRM log file to see if anything went wrong!
+![start sync](https://github.com/mattwire/uk.co.vedaconsulting.smartdebit/blob/master/wiki/smartdebit_startsync.png)
+
 ![sync task complete](https://github.com/mattwire/uk.co.vedaconsulting.smartdebit/blob/master/wiki/smartdebit_sync_complete.png)
 
 ## Reconcile Transactions
