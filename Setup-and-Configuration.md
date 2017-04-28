@@ -20,7 +20,7 @@ In addition, a scheduled job is installed.  This performs automatic sync of succ
 
 ## Settings
 Each setting has a help icon associated with it - click it for more information.
-
+![settings](https://github.com/mattwire/uk.co.vedaconsulting.smartdebit/blob/master/wiki/smartdebit_settings.png)
 ## Manual Sync
 This allows you to manually sync collection reports, AUDDIS and ARUDD records from Smart Debit.  Useful if you need to sync for a different period (the default is the last 3 months).
 
