@@ -1,4 +1,6 @@
 ## Manual Sync
+_This is normally done automatically via the scheduled synchronisation job and you would only ever want to do a manual sync if you want to know a little more about the process or are troubleshooting a sync issue._
+
 You can perform a manual sync by selecting _Manual Sync_ from the Administer->Smart Debit menu.
 
 ## Step 1: Select sync date
