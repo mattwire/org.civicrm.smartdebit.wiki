@@ -1,1 +1,4 @@
-Welcome to the uk.co.vedaconsulting.smartdebit wiki!
+Welcome to the uk.co.vedaconsulting.smartdebit wiki. Please select a page to continue.
+
+
+This extension replaces the uk.co.vedaconsulting.payment.smartdebit, uk.co.vedaconsulting.payment.ukdirectdebit and uk.co.vedaconsulting.module.smartdebitdd.  It is only compatible with CiviCRM version 4.7 and above.
