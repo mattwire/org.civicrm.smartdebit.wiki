@@ -1,6 +1,7 @@
 ## Initial sign-up (online or offline)
 * Recurring Contribution is created with status: _Pending_
 * Contribution is created with status: _Pending_
+
 _Note that a direct debit is not confirmed for at least 10 days meaning the payment will remain pending.  This will impact any associated membership which will also remain in the pending state until the payment is marked as Completed._
 
 ## Reconciliation
