@@ -1,5 +1,6 @@
 ## Important notes
 **The old ukdirectdebit extension MUST be uninstalled before installing this new extension.  However, all the payment information will be retained.**
+
 If you follow the instructions below the payment processor configuration will be retained, but the extension settings will NOT be migrated and will need to be done manually (take a screenshot of the settings page before uninstalling).
 
 ## Steps to upgrade from the older uk.co.vedaconsulting.payment.ukdirectdebit extension
