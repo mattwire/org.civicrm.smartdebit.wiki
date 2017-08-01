@@ -27,8 +27,8 @@ If you follow the instructions below the payment processor configuration will be
 
 * Download/install new extensions (smartdebit)
 
-`git clone https://github.com/mattwire/uk.co.vedaconsulting.smartdebit.git`
-`drush civicrm-ext-install uk.co.vedaconsulting.smartdebit`
+`git clone https://github.com/mattwire/org.civicrm.smartdebit.git`
+`drush civicrm-ext-install org.civicrm.smartdebit`
 
 * Change Payment processor type back to Smart_Debit in CiviCRM UI
 * Configure Smart debit extension (civicrm/smartdebit/settings)
