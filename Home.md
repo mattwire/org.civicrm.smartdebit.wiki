@@ -1,1 +1,0 @@
-Documentation: https://docs.civicrm.org/smartdebit/en/latest
